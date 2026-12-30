@@ -6,7 +6,7 @@ or by Pulsar.
 
 ## Add it to Pulsar
 
-Needs Pulsar 2.5.1 or newer. In Pulsar's **Sources** screen add a **Hub (Remote)**:
+Needs Pulsar 2.5.1 or newer. In the game open **Plugins**, then **Sources**. Under **Hubs** choose **Hub (Remote)**, click **+** and fill in:
 
 | Field | Value |
 |---|---|
@@ -14,7 +14,7 @@ Needs Pulsar 2.5.1 or newer. In Pulsar's **Sources** screen add a **Hub (Remote)
 | Repository | `Denney-tech/SE2-Prototypes-for-Pulsar` |
 | Revision | `main` |
 
-The prototypes then appear under **Add plugin**, marked "(prototype)".
+Click **Add**, then **Apply**. The prototypes then appear under **Add plugin**, marked "(prototype)".
 
 ## What it does
 

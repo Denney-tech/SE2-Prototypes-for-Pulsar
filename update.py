@@ -34,7 +34,7 @@ def entry(plugin, loader):
         ("Commit", loader),
         ("FriendlyName", manifest["name"] + " (prototype)"),
         ("Author", manifest["author"]),
-        ("Tooltip", "A prototype from Keen's Prototype Hub."),
+        ("Tooltip", re.split(r"(?<=[.:]) ", manifest["description"])[0].rstrip(":")),
         ("Description", "\n".join(text)),
     ):
         ET.SubElement(root, name).text = value
