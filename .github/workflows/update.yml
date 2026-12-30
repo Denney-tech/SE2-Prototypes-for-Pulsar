@@ -1,0 +1,33 @@
+name: Update the list
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [Loader/**, update.py, .github/workflows/update.yml]
+permissions:
+  contents: write
+  actions: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the last commit of Loader/ is looked up
+      - run: python3 update.py
+      - name: Commit what changed
+        run: |
+          git add -A Plugins
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update from Keen's catalog"
+          git push
+      - name: Keep the schedule on # GitHub stops schedules of public repositories after 60 quiet days
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
