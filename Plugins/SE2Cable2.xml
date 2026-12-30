@@ -1,0 +1,31 @@
+<PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>SE2Cable2</Id>
+  <RepoId>Denney-tech/SE2-Prototypes-for-Pulsar</RepoId>
+  <Commit>f5177eea3db7bbdc167e07b9cfefaf25932139d7</Commit>
+  <FriendlyName>Contract Attraction Beam for Lifting Equipment C.A.B.L.E (prototype)</FriendlyName>
+  <Author>Keen Software House</Author>
+  <Tooltip>A prototype from Keen's Prototype Hub.</Tooltip>
+  <Description>A handheld gravity gun (Compact Attraction Beam for Lifting Equipment). With empty hands, beam a ship or loose block, carry it with weight and lag, rotate it, pry single blocks off a grid, and fuse what you carry onto another grid at a bubble node.
+
+Keys:
+Keyboard Numpad3: Toggle C.A.B.L.E mode (empty hands, on foot)
+Keyboard A: With Ctrl held: turn the held grid left
+Keyboard Control: Hold with W/A/S/D/Q/E to rotate the held grid
+Keyboard D: With Ctrl held: turn the held grid right
+Keyboard E: With Ctrl held: roll the held grid clockwise
+Keyboard Q: With Ctrl held: roll the held grid anticlockwise
+Keyboard S: With Ctrl held: pitch the held grid toward you
+Keyboard W: With Ctrl held: pitch the held grid away from you
+Mouse Left: Hold: attraction beam on the aimed grid
+Mouse Middle: Hold: pry the aimed block off its grid
+Mouse Right: Tap: place/remove a bubble node. Hold: precision preview, release to place
+Mouse VerticalWheel: Push / pull the held grid
+
+Single player. Tuning lives in Cable.json next to the DLL (hot-reloaded).
+
+Version 0.1.0, built for game 4.0.0.3169. From Keen's Prototype Hub, listed here unofficially.</Description>
+  <SourceDirectories>
+    <Directory>Loader</Directory>
+  </SourceDirectories>
+  <Asset Name="Prototype" Url="https://github.com/KeenSoftwareHouse/PrototypeHubCatalogPublic/releases/download/catalog/SE2Cable2-74ba3a00.zip" Sha256="0c6c3e4add4e4ab37b41efb3575ac2682739a7dd9f98d986099e9fbdc2abc3fb" Extract="true" />
+</PluginData>

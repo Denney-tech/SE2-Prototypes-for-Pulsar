@@ -1,0 +1,24 @@
+<PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>SE2ShipRecall2</Id>
+  <RepoId>Denney-tech/SE2-Prototypes-for-Pulsar</RepoId>
+  <Commit>f5177eea3db7bbdc167e07b9cfefaf25932139d7</Commit>
+  <FriendlyName>Ship Recall (prototype)</FriendlyName>
+  <Author>Keen Software House</Author>
+  <Tooltip>A prototype from Keen's Prototype Hub.</Tooltip>
+  <Description>Ship recall and delivery. On foot, Numpad7 lists your ships: pick one and it appears behind you, flies in on its own thrusters (real force and flames) within its gyro limits and lands on all its gear beside you - on the ground, a landing pad or the deck you stand on - with a red smoke flare marking the spot. In space it pulls up alongside; with nowhere flat it hovers for you to climb aboard; rovers are lowered beside you by an NPC sky crane (or drive up, set the handbrake and beep). Only ships that could really make it are offered (lift in the air where you stand, no ion in atmosphere, gyros, gear), the rest show why. Numpad9 opens a drop ship catalog: buy a ship from a blueprint and it is delivered the same way, powered, charged and fuelled.
+
+Keys:
+Keyboard Numpad9: Open / close the drop ship catalog (on foot)
+Keyboard Numpad7: Open / close the ship recall list (on foot)
+Mouse Left: Recall the picked ship
+Mouse Right: Close the recall list
+Mouse VerticalWheel: Pick a ship in the recall list
+
+Prototype, single player. Needs Space Engineers 2 4.0.0.3169 (Steam retail) or newer. Feel numbers in ShipRecall.tuning.json next to the DLL (hot-reloaded); drop ship prices and blueprint folders in ShipRecall.catalog.json (the sky crane and catalog blueprints ship with the plugin and are copied into your Blueprints folder if missing). Trees on a landing spot or in a rover's way are broken (explosion damage path).
+
+Version 0.5.0, built for game 4.0.0.3169. From Keen's Prototype Hub, listed here unofficially.</Description>
+  <SourceDirectories>
+    <Directory>Loader</Directory>
+  </SourceDirectories>
+  <Asset Name="Prototype" Url="https://github.com/KeenSoftwareHouse/PrototypeHubCatalogPublic/releases/download/catalog/SE2ShipRecall2-fa2b0655.zip" Sha256="dd6843d3aaf5d7bd8674e6ccd2e55f4b5f4434a253286ffef63529d062266dd5" Extract="true" />
+</PluginData>

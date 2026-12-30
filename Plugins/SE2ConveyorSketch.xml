@@ -1,0 +1,24 @@
+<PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>SE2ConveyorSketch</Id>
+  <RepoId>Denney-tech/SE2-Prototypes-for-Pulsar</RepoId>
+  <Commit>f5177eea3db7bbdc167e07b9cfefaf25932139d7</Commit>
+  <FriendlyName>Conveyor Route Planner (prototype)</FriendlyName>
+  <Author>Keen Software House</Author>
+  <Tooltip>A prototype from Keen's Prototype Hub.</Tooltip>
+  <Description>Draw conveyor routes yourself and build them in one go. Click a free port to start, click along a live axis-locked leg (up and down too) to add legs, click another port to finish, click a route piece to connect or branch (T, cross and node junctions are chosen for you), and start more routes from other ports. The exact pieces show as holograms while you draw, legs stop at walls, pipe size drops to small with adaptors where large won't fit, and a right click places everything.
+
+Keys:
+Keyboard Numpad7: Turn the conveyor sketch tool on or off
+Keyboard Back: Sketch tool: undo the last click
+Keyboard Escape: Sketch tool: cancel the sketch; again with nothing sketched turns the tool off
+Mouse Left: Sketch tool: click to start a route, add a leg, finish at a port, connect to another route's piece, or (when not drawing) branch from a piece
+Mouse Right: Sketch tool: build all sketched routes
+
+Single player prototype. Pieces are placed through the normal block placer, so creative builds them directly and survival places holograms to weld.
+
+Version 0.5.2, built for game 4.0.0.3169. From Keen's Prototype Hub, listed here unofficially.</Description>
+  <SourceDirectories>
+    <Directory>Loader</Directory>
+  </SourceDirectories>
+  <Asset Name="Prototype" Url="https://github.com/KeenSoftwareHouse/PrototypeHubCatalogPublic/releases/download/catalog/SE2ConveyorSketch-c2880d65.zip" Sha256="f074c9bd9b9330970b20cf831d7a388b582fd1849b9fca82f4acbefcc83d330f" Extract="true" />
+</PluginData>

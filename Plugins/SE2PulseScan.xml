@@ -1,0 +1,21 @@
+<PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>SE2PulseScan</Id>
+  <RepoId>Denney-tech/SE2-Prototypes-for-Pulsar</RepoId>
+  <Commit>f5177eea3db7bbdc167e07b9cfefaf25932139d7</Commit>
+  <FriendlyName>PulseScan (prototype)</FriendlyName>
+  <Author>Keen Software House</Author>
+  <Tooltip>A prototype from Keen's Prototype Hub.</Tooltip>
+  <Description>Find ore with a sonar pulse: hold the middle mouse button with a hand drill out, release, and a wave sweeps the ground and outlines the ore it finds. Press R for a menu to scan for one ore type.
+
+Keys:
+Mouse Middle: Hold to charge an ore scan, release to send the pulse (hand drill out, or in a ship with a drill)
+Keyboard R: Hold for the ore menu: pick which ore the scan looks for (hand drill out)
+
+Tuning: SE2PulseScan.cfg next to the DLL, hot-reloaded while playing.
+
+Version 0.2.0, built for game 4.0.0.3169. From Keen's Prototype Hub, listed here unofficially.</Description>
+  <SourceDirectories>
+    <Directory>Loader</Directory>
+  </SourceDirectories>
+  <Asset Name="Prototype" Url="https://github.com/KeenSoftwareHouse/PrototypeHubCatalogPublic/releases/download/catalog/SE2PulseScan-c14e0d80.zip" Sha256="816c526bee22b4f07c9c75ab1e1c921b67cb8bd810616ac35d440d0b8888335c" Extract="true" />
+</PluginData>

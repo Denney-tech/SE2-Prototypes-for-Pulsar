@@ -1,0 +1,20 @@
+<PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>SE2Shipyard</Id>
+  <RepoId>Denney-tech/SE2-Prototypes-for-Pulsar</RepoId>
+  <Commit>f5177eea3db7bbdc167e07b9cfefaf25932139d7</Commit>
+  <FriendlyName>Shipyard (prototype)</FriendlyName>
+  <Author>Keen Software House</Author>
+  <Tooltip>A prototype from Keen's Prototype Hub.</Tooltip>
+  <Description>Press Ctrl+J anywhere to open a virtual shipyard: assemble a ship from snap-together modules with an orbit camera, see its stats and cost, and launch it for real.
+
+Keys:
+Mouse VerticalWheel: Zoom in the virtual shipyard.
+
+Single player. Showcase release: building is free (the price is shown only). Does not currently contain modules with power or gyroscopes in them.
+
+Version 0.17.1, built for game 4.0.0.3169. From Keen's Prototype Hub, listed here unofficially.</Description>
+  <SourceDirectories>
+    <Directory>Loader</Directory>
+  </SourceDirectories>
+  <Asset Name="Prototype" Url="https://github.com/KeenSoftwareHouse/PrototypeHubCatalogPublic/releases/download/catalog/SE2Shipyard-64ec79d0.zip" Sha256="25ea3165b8f4462e16a997c66a90e4850161a8fc572a186b82780d8c7540f35a" Extract="true" />
+</PluginData>
