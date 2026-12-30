@@ -4,7 +4,7 @@
   <Commit>f5177eea3db7bbdc167e07b9cfefaf25932139d7</Commit>
   <FriendlyName>Ship Recall (prototype)</FriendlyName>
   <Author>Keen Software House</Author>
-  <Tooltip>A prototype from Keen's Prototype Hub.</Tooltip>
+  <Tooltip>Ship recall and delivery.</Tooltip>
   <Description>Ship recall and delivery. On foot, Numpad7 lists your ships: pick one and it appears behind you, flies in on its own thrusters (real force and flames) within its gyro limits and lands on all its gear beside you - on the ground, a landing pad or the deck you stand on - with a red smoke flare marking the spot. In space it pulls up alongside; with nowhere flat it hovers for you to climb aboard; rovers are lowered beside you by an NPC sky crane (or drive up, set the handbrake and beep). Only ships that could really make it are offered (lift in the air where you stand, no ion in atmosphere, gyros, gear), the rest show why. Numpad9 opens a drop ship catalog: buy a ship from a blueprint and it is delivered the same way, powered, charged and fuelled.
 
 Keys:

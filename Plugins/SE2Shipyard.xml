@@ -4,7 +4,7 @@
   <Commit>f5177eea3db7bbdc167e07b9cfefaf25932139d7</Commit>
   <FriendlyName>Shipyard (prototype)</FriendlyName>
   <Author>Keen Software House</Author>
-  <Tooltip>A prototype from Keen's Prototype Hub.</Tooltip>
+  <Tooltip>Press Ctrl+J anywhere to open a virtual shipyard</Tooltip>
   <Description>Press Ctrl+J anywhere to open a virtual shipyard: assemble a ship from snap-together modules with an orbit camera, see its stats and cost, and launch it for real.
 
 Keys:

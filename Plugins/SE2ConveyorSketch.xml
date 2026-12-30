@@ -4,7 +4,7 @@
   <Commit>f5177eea3db7bbdc167e07b9cfefaf25932139d7</Commit>
   <FriendlyName>Conveyor Route Planner (prototype)</FriendlyName>
   <Author>Keen Software House</Author>
-  <Tooltip>A prototype from Keen's Prototype Hub.</Tooltip>
+  <Tooltip>Draw conveyor routes yourself and build them in one go.</Tooltip>
   <Description>Draw conveyor routes yourself and build them in one go. Click a free port to start, click along a live axis-locked leg (up and down too) to add legs, click another port to finish, click a route piece to connect or branch (T, cross and node junctions are chosen for you), and start more routes from other ports. The exact pieces show as holograms while you draw, legs stop at walls, pipe size drops to small with adaptors where large won't fit, and a right click places everything.
 
 Keys:

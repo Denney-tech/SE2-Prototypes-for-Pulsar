@@ -4,7 +4,7 @@
   <Commit>f5177eea3db7bbdc167e07b9cfefaf25932139d7</Commit>
   <FriendlyName>NightVision (prototype)</FriendlyName>
   <Author>Keen Software House</Author>
-  <Tooltip>A prototype from Keen's Prototype Hub.</Tooltip>
+  <Tooltip>Press N to cycle your view between normal, green night vision that makes dark scenes about 36x brighter, and white-hot thermal vision that shows which blocks are working, powered or firing.</Tooltip>
   <Description>Press N to cycle your view between normal, green night vision that makes dark scenes about 36x brighter, and white-hot thermal vision that shows which blocks are working, powered or firing. A hint suggests night vision when you fly in the dark.
 
 Single player tested. Thermal: armour blocks show as cold (drawn per grid, can't be highlighted). The key is read raw, so typing n in chat also switches modes; rebind via ToggleKey in NightVision.cfg next to the DLL. NightVisionMonotone.hlsl and ThermalVision.hlsl must stay next to the DLL.

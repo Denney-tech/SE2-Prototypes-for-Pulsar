@@ -4,7 +4,7 @@
   <Commit>f5177eea3db7bbdc167e07b9cfefaf25932139d7</Commit>
   <FriendlyName>PulseScan (prototype)</FriendlyName>
   <Author>Keen Software House</Author>
-  <Tooltip>A prototype from Keen's Prototype Hub.</Tooltip>
+  <Tooltip>Find ore with a sonar pulse</Tooltip>
   <Description>Find ore with a sonar pulse: hold the middle mouse button with a hand drill out, release, and a wave sweeps the ground and outlines the ore it finds. Press R for a menu to scan for one ore type.
 
 Keys:
