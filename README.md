@@ -6,12 +6,14 @@ or by Pulsar.
 
 ## Add it to Pulsar
 
-Needs Pulsar 2.5.1 or newer. Pulsar only shows its **Sources** button when it is started with `-sources`. In Steam, open the launch options
-of Space Engineers 2 and add it after `%command%`, for example:
+Needs Pulsar 2.5.1 or newer. Pulsar hides its **Sources** button until it is started with `-sources`. To always have it, put this line in a
+file `flags.txt` in Pulsar's own folder, the one with `Modern.exe` (create the file if there is none):
 
 ```
-"C:\path\to\Pulsar\Modern.exe" %command% -sources
+-sources
 ```
+
+This also turns it on for Space Engineers 1. For one game only, add `-sources` after `%command%` in its Steam launch options instead.
 
 Then start the game, open **Plugins** and **Sources**. Under **Hubs** choose **Hub (Remote)**, click **+** and fill in:
 
