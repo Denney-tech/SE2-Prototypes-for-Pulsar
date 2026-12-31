@@ -6,7 +6,14 @@ or by Pulsar.
 
 ## Add it to Pulsar
 
-Needs Pulsar 2.5.1 or newer. In the game open **Plugins**, then **Sources**. Under **Hubs** choose **Hub (Remote)**, click **+** and fill in:
+Needs Pulsar 2.5.1 or newer. Pulsar only shows its **Sources** button when it is started with `-sources`. In Steam, open the launch options
+of Space Engineers 2 and add it after `%command%`, for example:
+
+```
+"C:\path\to\Pulsar\Modern.exe" %command% -sources
+```
+
+Then start the game, open **Plugins** and **Sources**. Under **Hubs** choose **Hub (Remote)**, click **+** and fill in:
 
 | Field | Value |
 |---|---|
